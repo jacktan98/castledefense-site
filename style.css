@@ -102,7 +102,7 @@ section { position: relative }
   .peekSp { display: block; float: right; width: 0 }
   .lede .peek { position: static; float: right; clear: right; height: 190px; margin: 0 0 -20px 14px }
 }
-@media (max-width: 560px) { .lede .peek { height: 130px; margin: 0 -26px -40px 8px } }
+@media (max-width: 560px) { .lede .peek { height: 130px; margin: 0 0 -30px 8px } }
 
 /* contact */
 .contact { padding: 0 0 80px; text-align: center }
