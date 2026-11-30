@@ -14,7 +14,7 @@
 <meta name="theme-color" content="#100e0a">
 <link rel="icon" href="/img/icon-64.png?v=2">
 <link rel="apple-touch-icon" href="/img/icon-180.png?v=2">
-<link rel="stylesheet" href="/style.css?v=16">
+<link rel="stylesheet" href="/style.css?v=17">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -31,8 +31,7 @@
 
 <main>
 <section class="lede"><div class="wrap">
-  <p>The Warlord took the kingdom and killed the King. You escaped as a child. Now you are back, with three villagers and a wooden fort, to take it back one town at a time.</p>
-  <img class="peek peekR" src="/img/fig/heir.webp?v=7" alt="" width="454" height="520">
+  <p><span class="peekSp" aria-hidden="true"></span><img class="peek peekR" src="/img/fig/heir.webp?v=7" alt="" width="454" height="520">The Warlord took the kingdom and killed the King. You escaped as a child. Now you are back, with three villagers and a wooden fort, to take it back one town at a time.</p>
 </div></section>
 
 <section class="film"><div class="wrap">
@@ -97,6 +96,20 @@
   <nav><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="mailto:support@castledefense.app">support@castledefense.app</a></nav>
   <span class="tm">Apple, iPhone, iPad and App Store are trademarks of Apple Inc.</span>
 </div></footer>
+<script>
+// the story beside the Heir: on narrower screens he stands at the end of the text and only the last lines wrap round him
+// (Jack: the top lines were kept narrow for nothing); a spacer float pushes him down to the paragraph's foot
+(function () {
+  var p = document.querySelector('.lede p'), sp = p && p.querySelector('.peekSp'), im = p && p.querySelector('.peek'); if (!sp) return;
+  function fit() {
+    if (getComputedStyle(sp).display === 'none') return;
+    var hang = parseFloat(getComputedStyle(im).marginBottom) || 0, ih = im.getBoundingClientRect().height + hang, h = 0;
+    sp.style.height = '0px';
+    for (var i = 0; i < 5; i++) { var nh = p.clientHeight; if (nh === h) break; h = nh; sp.style.height = Math.max(0, h - ih) + 'px'; }
+  }
+  addEventListener('resize', fit); addEventListener('load', fit); if (document.fonts) document.fonts.ready.then(fit); fit();
+})();
+</script>
 <script>
 // the hero's moving background: a 16 s loop (about 1.5 MB on a phone, 4 MB on a computer), loaded only after the page has shown;
 // the still picture stays underneath until it plays, and it pauses out of view. iPhones play a video on their own only when it is
