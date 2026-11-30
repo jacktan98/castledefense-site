@@ -128,7 +128,7 @@ footer .tm { flex-basis: 100%; margin-top: 8px; font-size: 13px; opacity: .7 }
 
 /* boxes: the numbers, the two prices, and the panels on the text pages */
 .nums { padding: 8px 0 104px }
-.nums ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px }
+.nums ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px }
 .nums li { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 16px; align-items: center; padding: 22px 22px; border: 1px solid var(--rule); border-radius: 12px; background: linear-gradient(180deg, rgba(227, 191, 102, .08), rgba(227, 191, 102, .02)) }
 .nums li img { grid-row: span 2; width: 52px; height: 52px; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .6)) }
 .nums b { font: 46px/1 var(--title); color: var(--gold) }
@@ -168,6 +168,7 @@ footer .tm { flex-basis: 100%; margin-top: 8px; font-size: 13px; opacity: .7 }
 @media (max-width: 860px) {
   .nums { padding-bottom: 72px }
   .nums ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px }
+  .nums li:last-child { grid-column: span 2; justify-self: center; width: calc(50% - 6px) }
   .nums li { padding: 16px; column-gap: 12px }
   .nums li img { width: 40px; height: 40px }
   .nums b { font-size: 38px }
