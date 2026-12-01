@@ -211,3 +211,9 @@ footer .tm { flex-basis: 100%; margin-top: 8px; font-size: 13px; opacity: .7 }
 .end .stores { justify-content: center }
 .badge { display: inline-block; line-height: 0 }
 .badge img { height: 54px; width: auto; display: block }
+
+/* "Watch more on YouTube" under the trailer (Jack, 2026-12-01) */
+.yt { text-align: center; margin: 18px 0 0 }
+.yt a { display: inline-flex; align-items: center; gap: 10px; color: var(--gold); text-decoration: none; font-size: 18px; font-weight: 500 }
+.yt a:hover span { text-decoration: underline }
+.yt svg { display: block }
