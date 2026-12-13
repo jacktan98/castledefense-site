@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="96x96" href="/img/icon-96.png?v=3">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png?v=3">
 <link rel="apple-touch-icon" href="/img/icon-180.png?v=3">
-<link rel="stylesheet" href="/style.css?v=21">
+<link rel="stylesheet" href="/style.css?v=22">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -45,7 +45,7 @@
 
 <section class="feats"><div class="wrap">
   <h2 class="head">The game</h2>
-  <div class="feat"><div class="pic"><div class="frame"><img src="/img/1heir.jpg?v=4" alt="The Heir on a rearing horse in a column of gold light" loading="lazy" width="1600" height="736"></div><img class="fig" src="/img/fig/ranger.webp?v=8" alt="" loading="lazy" width="321" height="520"></div>
+  <div class="feat"><div class="pic"><div class="frame"><img src="/img/1heir.jpg?v=4" alt="The Heir on a rearing horse in a column of gold light" loading="lazy" width="1600" height="736"></div><img class="fig" src="/img/fig/ranger.webp?v=9" alt="" loading="lazy" width="419" height="520"></div>
     <div class="txt"><img class="ico" src="/img/ico/hero.svg?v=2" alt=""><h3>Heroes at your side</h3><p>5 heroes, each with 3 skills to learn. They level up as they fight and carry their levels from stage to stage.</p></div></div>
   <div class="feat"><div class="pic"><div class="frame"><img src="/img/2town.jpg?v=4" alt="The Priest blessing the town's workers" loading="lazy" width="1600" height="736"></div><img class="fig" src="/img/fig/lumberjack.webp?v=8" alt="" loading="lazy" width="424" height="520"></div>
     <div class="txt"><img class="ico" src="/img/ico/wood.svg" alt=""><h3>Build by day</h3><p>Put your villagers to work on wood, stone and food. Timber huts become stone halls as the town grows.</p></div></div>
@@ -89,7 +89,7 @@
   <div class="stores"><a class="badge" href="https://apps.apple.com/app/id6832629905"><img src="/img/appstore-badge.svg" alt="Download on the App Store" width="162" height="54"></a><a class="badge" href="https://noobstickz.itch.io/castledefense-medieval"><img src="/img/itch-badge.svg?v=3" alt="Play free demo on itch.io" width="162" height="54"></a></div>
   <div class="army" aria-hidden="true">
     <div class="side town"><img src="/img/fig/rider.webp?v=8" alt="" loading="lazy" style="z-index:1;--h:1.298;--b:0.000"><img src="/img/fig/crossbow.webp?v=8" alt="" loading="lazy" style="z-index:2;--h:0.784;--b:0.044"><img src="/img/fig/builder.webp?v=8" alt="" loading="lazy" style="z-index:3;--h:0.783;--b:0.000"></div>
-    <div class="side foe"><img src="/img/fig/raider_spear.webp?v=8" alt="" loading="lazy" style="z-index:3;--h:0.954;--b:0.225"><img src="/img/fig/raider_horse.webp?v=8" alt="" loading="lazy" style="z-index:2;--h:1.304;--b:0.000"><img src="/img/fig/raider_ballista.webp?v=8" alt="" loading="lazy" style="z-index:1;--h:1.585;--b:0.015"></div>
+    <div class="side foe"><img src="/img/fig/raider_spear.webp?v=9" alt="" loading="lazy" style="z-index:3;--h:0.892;--b:0.171"><img src="/img/fig/raider_horse.webp?v=8" alt="" loading="lazy" style="z-index:2;--h:1.304;--b:0.000"><img src="/img/fig/raider_ballista.webp?v=8" alt="" loading="lazy" style="z-index:1;--h:1.585;--b:0.015"></div>
   
   </div>
 </div></section>
@@ -124,7 +124,7 @@
   v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.setAttribute('webkit-playsinline', '');
   v.addEventListener('playing', function () { v.classList.add('on'); });
   var seen = true, play = function () { if (!seen) return; var p = v.play(); if (p && p.catch) p.catch(function () {}); };
-  v.src = '/video/hero-' + (innerWidth <= 900 ? 'sm' : 'lg') + '.mp4?v=2'; v.load(); play();
+  v.src = '/video/hero-' + (innerWidth <= 900 ? 'sm' : 'lg') + '.mp4?v=3'; v.load(); play();
   ['touchstart', 'pointerdown', 'scroll'].forEach(function (k) { addEventListener(k, function f() { if (v.paused) play(); else removeEventListener(k, f); }, { passive: true }); });
   if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { seen = e[0].isIntersecting; seen ? play() : v.pause(); }).observe(v);
 })();

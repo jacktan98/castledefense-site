@@ -23,7 +23,7 @@ img, video { max-width: 100%; height: auto; display: block }
 .plain .top { position: static; border-bottom: 1px solid var(--rule) }
 
 /* hero */
-.hero { position: relative; min-height: min(92vh, 780px); display: flex; align-items: flex-end; background: #0b0906 url(img/hero.jpg) 0% 38% / auto 128% }
+.hero { position: relative; min-height: min(92vh, 780px); display: flex; align-items: flex-end; background: #0b0906 url(img/hero.jpg?v=2) 0% 38% / auto 128% }
 /* the castle sits right of the title; very wide screens just fill */
 @media (min-width: 1900px) { .hero { background-size: cover; background-position: 50% 40% } }
 /* the moving background lies exactly over the still (the same placing as the background's), fading in once it plays */
